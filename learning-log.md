@@ -18,7 +18,7 @@ I'm learning Git and version control to track my work.
 
 ### YYYY-MM-DD — Topic title
 
-**Goal:** What I set out to learn.
+**Goal:** What I set out to learn.  
 
 **Notes:**
 
