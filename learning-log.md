@@ -13,7 +13,6 @@ I'm learning Git and version control to track my work.
 ## What I Learned Today
 
 - Git tracks changes to files over time
-- Git is like a time machine — every commit saves a moment you can return to
 
 ## Entries
 
@@ -25,7 +24,7 @@ I'm learning Git and version control to track my work.
 
 - 
 
-**Commands:**
+**Commands:** 
 
 ```bash
 # example
